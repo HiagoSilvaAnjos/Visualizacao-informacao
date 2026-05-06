@@ -17,7 +17,7 @@
     "unique_detail_words": 15247,
     "avg_words_detail": 1.44,
     "org_nodes": 75,
-    "org_links": 0
+    "org_links": 74
   },
   "sn_counts": {
     "sent": 7407,
@@ -134,8 +134,39 @@
       2023
     ]
   ],
-  "dept_counts": {},
-  "role_counts": {},
+  "dept_counts": {
+    "executive_suite": 3,
+    "products": 1,
+    "residential_app": 3,
+    "property_ops_console": 3,
+    "analytics_suite": 3,
+    "integrations": 3,
+    "human_resources": 1,
+    "hiring": 2,
+    "benefits": 2,
+    "professional_development": 1,
+    "legal": 1,
+    "ip": 1,
+    "mergers_and_acquisitions": 1,
+    "corporate_contracts": 2,
+    "client_contracts": 2,
+    "finance": 2,
+    "information_technologies": 1,
+    "ai_systems": 2,
+    "infrastructure": 2,
+    "helpdesk": 2,
+    "customer_support": 1,
+    "phone_center": 3,
+    "billing": 2,
+    "concierge": 2,
+    "public_relations": 3
+  },
+  "role_counts": {
+    "CEO": 1,
+    "CFO": 1,
+    "COO": 1,
+    "Department Lead": 5
+  },
   "missing": {
     "when": {
       "count": 0,
