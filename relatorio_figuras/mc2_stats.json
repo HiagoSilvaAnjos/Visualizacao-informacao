@@ -1,0 +1,284 @@
+{
+  "stats": {
+    "total_events": 185147,
+    "unique_short_names": 24,
+    "unique_parties": 201,
+    "null_when": 0,
+    "null_short_name": 0,
+    "null_parties": 0,
+    "null_details": 37357,
+    "null_id": 0,
+    "duplicate_ids": 0,
+    "period_start": "2046-05-08 17:18:12",
+    "period_end": "2046-07-16 14:05:59",
+    "duration_days": 68,
+    "total_text_snippets": 161942,
+    "total_detail_words": 199926,
+    "unique_detail_words": 15247,
+    "avg_words_detail": 1.44,
+    "org_nodes": 75,
+    "org_links": 0
+  },
+  "sn_counts": {
+    "sent": 7407,
+    "propose_meeting": 3574,
+    "access_email": 6442,
+    "assign_agent_task": 18856,
+    "access_files": 3571,
+    "list_files": 2640,
+    "queue_subordinate_task": 17038,
+    "read_file": 18838,
+    "suggest_contacts": 3617,
+    "give_advice": 4041,
+    "check_email": 37286,
+    "check_access": 3710,
+    "enter_room": 3710,
+    "create_file": 16000,
+    "saidit_post_check": 71,
+    "post_saidit": 133,
+    "saidit_post": 108,
+    "send_email": 45,
+    "ask_agent": 410,
+    "post_flex": 156,
+    "flex_post": 120,
+    "received": 7266,
+    "delete_file": 15057,
+    "check_in": 15051
+  },
+  "party_type_counts": {
+    "person": 118600,
+    "world": 2957,
+    "Agent/person": 101326,
+    "system": 45509,
+    "agent": 2573
+  },
+  "top_parties": [
+    [
+      "system:file_system",
+      45165
+    ],
+    [
+      "Agent/person:zoey_drydock",
+      30339
+    ],
+    [
+      "Agent/person:gabriel_sonar",
+      21613
+    ],
+    [
+      "Agent/person:owen_hatch",
+      15770
+    ],
+    [
+      "Agent/person:evelyn_dock",
+      10254
+    ],
+    [
+      "person:zoey_drydock",
+      8139
+    ],
+    [
+      "person:gabriel_sonar",
+      6042
+    ],
+    [
+      "person:owen_hatch",
+      5075
+    ],
+    [
+      "person:evelyn_dock",
+      4176
+    ],
+    [
+      "world:calendar",
+      2957
+    ],
+    [
+      "person:olivia_keel",
+      2285
+    ],
+    [
+      "person:david_breakwater",
+      2200
+    ],
+    [
+      "person:daniel_gangway",
+      2170
+    ],
+    [
+      "person:chloe_ballast",
+      2166
+    ],
+    [
+      "person:william_rudder",
+      2130
+    ],
+    [
+      "person:matthew_tide",
+      2120
+    ],
+    [
+      "person:ella_pilot",
+      2109
+    ],
+    [
+      "person:julian_seaway",
+      2061
+    ],
+    [
+      "person:liam_anchor",
+      2046
+    ],
+    [
+      "person:alexander_jetty",
+      2023
+    ]
+  ],
+  "dept_counts": {},
+  "role_counts": {},
+  "missing": {
+    "when": {
+      "count": 0,
+      "pct": 0.0
+    },
+    "short_name": {
+      "count": 0,
+      "pct": 0.0
+    },
+    "parties": {
+      "count": 0,
+      "pct": 0.0
+    },
+    "details": {
+      "count": 37357,
+      "pct": 20.18
+    },
+    "id": {
+      "count": 0,
+      "pct": 0.0
+    }
+  },
+  "top_detail_words": [
+    [
+      "txt",
+      46105
+    ],
+    [
+      "meeting",
+      12149
+    ],
+    [
+      "request",
+      11688
+    ],
+    [
+      "calendar",
+      11686
+    ],
+    [
+      "agents",
+      2573
+    ],
+    [
+      "prompt",
+      2573
+    ],
+    [
+      "re",
+      2289
+    ],
+    [
+      "follow",
+      1881
+    ],
+    [
+      "operations",
+      1737
+    ],
+    [
+      "general",
+      1723
+    ],
+    [
+      "work",
+      1658
+    ],
+    [
+      "order",
+      1653
+    ],
+    [
+      "triage",
+      1653
+    ],
+    [
+      "update",
+      1378
+    ],
+    [
+      "json",
+      1210
+    ],
+    [
+      "requests",
+      1155
+    ],
+    [
+      "maintenance",
+      1153
+    ],
+    [
+      "vendor",
+      1144
+    ],
+    [
+      "dispatch",
+      1144
+    ],
+    [
+      "quick",
+      1062
+    ],
+    [
+      "emails",
+      653
+    ],
+    [
+      "coordination",
+      539
+    ],
+    [
+      "action",
+      537
+    ],
+    [
+      "needed",
+      537
+    ],
+    [
+      "week",
+      537
+    ],
+    [
+      "planning",
+      525
+    ],
+    [
+      "quarterly",
+      523
+    ],
+    [
+      "note",
+      523
+    ],
+    [
+      "package",
+      496
+    ],
+    [
+      "notifications",
+      496
+    ]
+  ],
+  "duplicate_ids": 0
+}
